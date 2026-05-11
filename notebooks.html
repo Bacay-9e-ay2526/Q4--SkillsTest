@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANHS Student Portal - Dashboard</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+
+        body{
+            background-color: #f4f4f9;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* Sidebar */
+        .bg-dark{
+            background-color: #8B0000 !important;
+            border-right: 4px solid #D4AF37;
+        }
+
+        /* Cards */
+        .card{
+            border-radius: 15px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover{
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(139, 0, 0, 0.25);
+        }
+
+        .card-img-top{
+            height: 220px;
+            object-fit: cover;
+        }
+
+        /* Buttons */
+        .btn-primary{
+            background-color: #8B0000;
+            border: none;
+        }
+
+        .btn-primary:hover{
+            background-color: #D4AF37;
+            color: black;
+        }
+
+        /* Private Points */
+        .points-display{
+            background-color: rgba(255,255,255,0.1);
+            padding: 10px;
+            border-radius: 10px;
+            border: 1px solid #D4AF37;
+            color: #D4AF37;
+            font-weight: bold;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container-fluid">
+        <div class="row">
+
+            <!-- SIDEBAR -->
+            <div class="bg-dark col-lg-2 p-4 text-center text-light" style="min-height:100vh;">
+
+                <h4 class="fw-bold mb-2">ANHS</h4>
+
+                <p class="small mb-4">
+                    Advanced Nurturing High School
+                </p>
+
+                <div class="points-display mb-4">
+                    <span class="small d-block text-uppercase">
+                        Private Points
+                    </span>
+
+                    100,000 P
+                </div>
+
+                <ul class="nav flex-column text-start">
+
+                    <li class="nav-item mb-3">
+                        <a href="notebooks.html" class="text-light text-decoration-none">
+                            📂 Database
+                        </a>
+                    </li>
+
+                    <li class="nav-item mb-3">
+                        <a href="#" class="text-light text-decoration-none">
+                            📊 Class Rankings
+                        </a>
+                    </li>
+
+                    <li class="nav-item mb-3">
+                        <a href="#" class="text-light text-decoration-none">
+                            📜 Special Exams
+                        </a>
+                    </li>
+
+                    <li class="nav-item mb-3">
+                        <a href="#" class="text-light text-decoration-none">
+                            👤 Student Profile
+                        </a>
+                    </li>
+
+                    <hr>
+
+                    <li class="nav-item">
+                        <a href="index.html" class="text-warning text-decoration-none">
+                            Logout
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- MAIN CONTENT -->
+            <div class="col-lg-10 p-5">
+
+                <div class="text-center mb-5">
+
+                    <h2 class="fw-bold">
+                        Welcome, Kiyotaka Ayanokouji
+                    </h2>
+
+                    <p class="text-muted">
+                        Class 1-D | Subject Databases
+                    </p>
+
+                </div>
+
+                <!-- SUBJECT CARDS -->
+                <div class="row g-4">
+
+                    <!-- 1 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card shadow-sm h-100">
+
+                            <img src="images (3).jpg" class="card-img-top" alt="Strategy">
+
+                            <div class="card-body text-center">
+
+                                <h5 class="card-title fw-bold">
+                                    Behavioral Strategy
+                                </h5>
+
+                                <p class="card-text text-muted small">
+                                    Instructor: Chabashira-sensei
+                                </p>
+
+                                <button class="btn btn-primary w-100">
+                                    Analyze
+                                </button>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card shadow-sm h-100">
+
+                            <img src="did-ayanakoji-use-his-full-potential-in-this-race-if-yes-is-v0-ig1iw041oavd1.webp" class="card-img-top" alt="Physical">
+
+                            <div class="card-body text-center">
+
+                                <h5 class="card-title fw-bold">
+                                    Physical Evaluation
+                                </h5>
+
+                                <p class="card-text text-muted small">
+                                    Instructor: Mashima-sensei
+                                </p>
+
+                                <button class="btn btn-primary w-100">
+                                    View Drills
+                                </button>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 3 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card shadow-sm h-100">
+
+                            <img src="Episode_001-083.webp" class="card-img-top" alt="Social">
+
+                            <div class="card-body text-center">
+
+                                <h5 class="card-title fw-bold">
+                                    Social Engineering
+                                </h5>
+
+                                <p class="card-text text-muted small">
+                                    Advanced Class Coordination
+                                </p>
+
+                                <button class="btn btn-primary w-100">
+                                    Negotiate
+                                </button>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 4 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card shadow-sm h-100">
+
+                            <img src="Rk6GfW8gz5bxnGy-yn6yZDm5R-f1i_eTyR8EbFStvMIQazxSAQPhLtmfZFFY0JbfbdY-Im14dvmWBkWIRFfeSIGO47BVkS0sxI0creQLwB2lsFkCYFqejh4qiP1_l70JTZKEdrKa_neTWIuJORUVR80kXuBRF-p-2IWmF5iHpOM2Y4FXbavJ_15NJkLh2rGE.jpg" class="card-img-top" alt="Logic">
+
+                            <div class="card-body text-center">
+
+                                <h5 class="card-title fw-bold">
+                                    Logic & Observation
+                                </h5>
+
+                                <p class="card-text text-muted small">
+                                    White Room Methodology
+                                </p>
+
+                                <button class="btn btn-primary w-100">
+                                    Study
+                                </button>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 5 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card shadow-sm h-100">
+
+                            <img src="Whiteroom.webp" class="card-img-top" alt="Psychological">
+
+                            <div class="card-body text-center">
+
+                                <h5 class="card-title fw-bold">
+                                    Psychological Warfare
+                                </h5>
+
+                                <p class="card-text text-muted small">
+                                    Mental Pressure & Manipulation
+                                </p>
+
+                                <button class="btn btn-primary w-100">
+                                    Observe
+                                </button>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 6 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card shadow-sm h-100">
+
+                            <img src="images (1).jpg" class="card-img-top" alt="White Room">
+
+                            <div class="card-body text-center">
+
+                                <h5 class="card-title fw-bold">
+                                    White Room Training
+                                </h5>
+
+                                <p class="card-text text-muted small">
+                                    Artificial Genius Program
+                                </p>
+
+                                <button class="btn btn-primary w-100">
+                                    Access
+                                </button>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 7 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card shadow-sm h-100">
+
+                            <img src="honami-ichinose.webp" class="card-img-top" alt="Leadership">
+
+                            <div class="card-body text-center">
+
+                                <h5 class="card-title fw-bold">
+                                    Elite Leadership
+                                </h5>
+
+                                <p class="card-text text-muted small">
+                                    Class Control Systems
+                                </p>
+
+                                <button class="btn btn-primary w-100">
+                                    Command
+                                </button>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 8 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card shadow-sm h-100">
+
+                            <img src="Exam.jpg" class="card-img-top" alt="Exams">
+
+                            <div class="card-body text-center">
+
+                                <h5 class="card-title fw-bold">
+                                    Survival Exams
+                                </h5>
+
+                                <p class="card-text text-muted small">
+                                    Island & Special Tests
+                                </p>
+
+                                <button class="btn btn-primary w-100">
+                                    Participate
+                                </button>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 9 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card shadow-sm h-100">
+
+                            <img src="smart.avif" class="card-img-top" alt="Hidden Intelligence">
+
+                            <div class="card-body text-center">
+
+                                <h5 class="card-title fw-bold">
+                                    Hidden Intelligence
+                                </h5>
+
+                                <p class="card-text text-muted small">
+                                    Concealed Abilities Analysis
+                                </p>
+
+                                <button class="btn btn-primary w-100">
+                                    Investigate
+                                </button>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-light p-3 text-center mt-5">
+
+        <p class="mb-0">
+            &copy; 2026 Advanced Nurturing High School Administration
+        </p>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,39 @@
+body {
+    background-color: #f4f4f9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Classroom of the Elite Deep Red Sidebar */
+.bg-dark {
+    background-color: #8B0000 !important; /* Maroon/Red from the school uniforms */
+    border-right: 4px solid #D4AF37; /* Gold trim */
+}
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 15px;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(139, 0, 0, 0.2) !important;
+}
+
+.btn-primary {
+    background-color: #8B0000;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #D4AF37;
+    color: black;
+}
+
+.points-display {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #D4AF37;
+    color: #D4AF37;
+    font-weight: bold;
+}

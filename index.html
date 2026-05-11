@@ -3,51 +3,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Q4 SkillsTest</title>
-    <link rel="stylesheet" href="style.css">
-    
+    <title>ANHS | Student Authentication</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
-     
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <div class="container">
-
-            <!--Column:2 Navigator  -->
-        <div class="nav col-2">
-            <a href=""><img src="" alt=""></a>
-            <ul class="nav flex-collum">
-                <li><a href=""> Menu 1</a></li>
-                <li><a href=""> Menu 2</a></li>
-                <li><a href=""> Menu 3</a></li>
-                <li><a href=""> Menu 4</a></li>
-                <li><a href=""> Menu 5</a></li>
-            </ul>
-        </div>
+<body style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('Episode_001-083.webp'); background-size: cover;">
     
+    <div class="container d-flex flex-column align-items-center justify-content-center" style="min-height: 100vh;">
+        
+        <div class="card bg-dark text-light p-5 shadow-lg border-0" style="max-width: 450px; border-top: 5px solid #D4AF37 !important;">
+            <div class="text-center mb-4">
+                <!-- ANHS Logo Placeholder -->
+                <img src="Tokyo_Metropolitan_Advanced_Nurturing_High_School_Logo.webp" alt="ANHS Logo" class="rounded-circle mb-3" style="width: 100px; height: 100px; border: 2px solid #D4AF37;">
+                <h2 class="fw-bold">STUDENT LOGIN</h2>
+                <p class="small text-secondary">Advanced Nurturing High School Portal</p>
+            </div>
 
-            <!-- Column:2 Notebook -->
-        <div class="vn col-2">
-            <h4 class="bg-dark text-white rounded p-3"></h4>
-            <p></p>
+            <div class="mb-3">
+                <label class="form-label small">STUDENT ID</label>
+                <input type="text" class="form-control bg-secondary text-white border-0" id="usernameInput" placeholder="000000000">
+            </div>
 
-        </div>
+            <div class="mb-4">
+                <label class="form-label small">ACCESS KEY</label>
+                <input type="password" class="form-control bg-secondary text-white border-0" id="passwordInput" placeholder="••••••••">
+            </div>
+
+            <button class="btn btn-warning w-100 fw-bold py-2" onclick="loginCheck()">VERIFY IDENTITY</button>
             
-            <!-- Column:8 Individual Vn -->
-        <div class="indiv-vn col-8">
-            <div class="card" style="width:400px">
-                <img class="card-img-top" src="img_avatar1.png" alt="Card image">
-                <div class="card-body">
-                    <h4 class="card-title">John Doe</h4>
-                    <p class="card-text">Some example text.</p>
-                    <a href="#" class="btn btn-primary">See Profile</a>
-                </div>
-                
+            <details class="mt-3 text-center">
+                <summary class="small text-muted" style="cursor:pointer">Forgot Credentials?</summary>
+                <p class="x-small mt-2 text-warning">ID: AyanokojiKiyotaka  | Pass: WhiteRoom</p>
+            </details>
         </div>
-
-
     </div>
-    
+
+    <script src="main.js"></script>
 </body>
 </html>
